@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Scouting System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      background: #1e293b;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .container {
+      margin-top: 50px;
+    }
+
+    .button {
+      display: block;
+      width: 250px;
+      margin: 15px auto;
+      padding: 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #3b82f6;
+      color: white;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      background: #2563eb;
+      transform: scale(1.05);
+    }
+
+    .secondary {
+      background: #10b981;
+    }
+
+    .secondary:hover {
+      background: #059669;
+    }
+
+    .danger {
+      background: #ef4444;
+    }
+
+    .danger:hover {
+      background: #dc2626;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 10px;
+      width: 100%;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    🤖 FRC Scouting System
+  </header>
+
+  <div class="container">
+    <button class="button" onclick="goToScout()">📊 Start Scouting</button>
+    <button class="button secondary" onclick="goToData()">📁 View Data</button>
+    <button class="button" onclick="goToTeams()">🤝 Team Lookup</button>
+    <button class="button danger" onclick="clearData()">🗑 Clear Local Data</button>
+  </div>
+
+  <footer>
+    Team #### • Competition Ready
+  </footer>
+
+  <script>
+    function goToScout() {
+      window.location.href = "scout.html";
+    }
+
+    function goToData() {
+      window.location.href = "data.html";
+    }
+
+    function goToTeams() {
+      window.location.href = "teams.html";
+    }
+
+    function clearData() {
+      if (confirm("Are you sure you want to clear local data?")) {
+        localStorage.clear();
+        alert("Data cleared");
+      }
+    }
+  </script>
+
+</body>
+</html>
